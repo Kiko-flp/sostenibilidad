@@ -13,3 +13,17 @@
 Conclusiones
 
 Referencias
+
+### Esquema de contenido
+
+```text
+Sostenibilidad aplicada al sistema productivo
+├── UD1 — Fundamentos de sostenibilidad
+├── UD2 — Unidad didáctica 2
+├── UD3 — Unidad didáctica 3
+└── UD4 — Unidad didáctica 4
+```
+
+### Licencia
+
+Este proyecto se distribuye bajo la licencia **GNU General Public License v3.0 (GPL-3.0)**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
